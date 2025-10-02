@@ -1,0 +1,576 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		3FDF47132E8E3D6D00513BEC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3FDF46FD2E8E3D6C00513BEC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3FDF47042E8E3D6C00513BEC;
+			remoteInfo = W04_Tiffany;
+		};
+		3FDF471D2E8E3D6D00513BEC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3FDF46FD2E8E3D6C00513BEC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3FDF47042E8E3D6C00513BEC;
+			remoteInfo = W04_Tiffany;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		3FDF47052E8E3D6C00513BEC /* W04_Tiffany.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = W04_Tiffany.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3FDF47122E8E3D6D00513BEC /* W04_TiffanyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = W04_TiffanyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3FDF471C2E8E3D6D00513BEC /* W04_TiffanyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = W04_TiffanyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		3FDF472F2E8E3E8100513BEC /* Exceptions for "W04_TiffanyTests" folder in "W04_TiffanyTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				W04_TiffanyUITestsLaunchTests.swift,
+			);
+			target = 3FDF47112E8E3D6D00513BEC /* W04_TiffanyTests */;
+		};
+		3FDF47302E8E3E8100513BEC /* Exceptions for "W04_TiffanyTests" folder in "W04_TiffanyUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				W04_TiffanyUITestsLaunchTests.swift,
+			);
+			target = 3FDF471B2E8E3D6D00513BEC /* W04_TiffanyUITests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		3FDF47072E8E3D6C00513BEC /* W04_Tiffany */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = W04_Tiffany;
+			sourceTree = "<group>";
+		};
+		3FDF47152E8E3D6D00513BEC /* W04_TiffanyTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3FDF472F2E8E3E8100513BEC /* Exceptions for "W04_TiffanyTests" folder in "W04_TiffanyTests" target */,
+				3FDF47302E8E3E8100513BEC /* Exceptions for "W04_TiffanyTests" folder in "W04_TiffanyUITests" target */,
+			);
+			path = W04_TiffanyTests;
+			sourceTree = "<group>";
+		};
+		3FDF471F2E8E3D6D00513BEC /* W04_TiffanyUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = W04_TiffanyUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3FDF47022E8E3D6C00513BEC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3FDF470F2E8E3D6D00513BEC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3FDF47192E8E3D6D00513BEC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3FDF46FC2E8E3D6C00513BEC = {
+			isa = PBXGroup;
+			children = (
+				3FDF47072E8E3D6C00513BEC /* W04_Tiffany */,
+				3FDF47152E8E3D6D00513BEC /* W04_TiffanyTests */,
+				3FDF471F2E8E3D6D00513BEC /* W04_TiffanyUITests */,
+				3FDF47062E8E3D6C00513BEC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3FDF47062E8E3D6C00513BEC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3FDF47052E8E3D6C00513BEC /* W04_Tiffany.app */,
+				3FDF47122E8E3D6D00513BEC /* W04_TiffanyTests.xctest */,
+				3FDF471C2E8E3D6D00513BEC /* W04_TiffanyUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3FDF47042E8E3D6C00513BEC /* W04_Tiffany */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3FDF47262E8E3D6D00513BEC /* Build configuration list for PBXNativeTarget "W04_Tiffany" */;
+			buildPhases = (
+				3FDF47012E8E3D6C00513BEC /* Sources */,
+				3FDF47022E8E3D6C00513BEC /* Frameworks */,
+				3FDF47032E8E3D6C00513BEC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				3FDF47072E8E3D6C00513BEC /* W04_Tiffany */,
+			);
+			name = W04_Tiffany;
+			packageProductDependencies = (
+			);
+			productName = W04_Tiffany;
+			productReference = 3FDF47052E8E3D6C00513BEC /* W04_Tiffany.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3FDF47112E8E3D6D00513BEC /* W04_TiffanyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3FDF47292E8E3D6D00513BEC /* Build configuration list for PBXNativeTarget "W04_TiffanyTests" */;
+			buildPhases = (
+				3FDF470E2E8E3D6D00513BEC /* Sources */,
+				3FDF470F2E8E3D6D00513BEC /* Frameworks */,
+				3FDF47102E8E3D6D00513BEC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3FDF47142E8E3D6D00513BEC /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3FDF47152E8E3D6D00513BEC /* W04_TiffanyTests */,
+			);
+			name = W04_TiffanyTests;
+			packageProductDependencies = (
+			);
+			productName = W04_TiffanyTests;
+			productReference = 3FDF47122E8E3D6D00513BEC /* W04_TiffanyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		3FDF471B2E8E3D6D00513BEC /* W04_TiffanyUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3FDF472C2E8E3D6D00513BEC /* Build configuration list for PBXNativeTarget "W04_TiffanyUITests" */;
+			buildPhases = (
+				3FDF47182E8E3D6D00513BEC /* Sources */,
+				3FDF47192E8E3D6D00513BEC /* Frameworks */,
+				3FDF471A2E8E3D6D00513BEC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3FDF471E2E8E3D6D00513BEC /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3FDF471F2E8E3D6D00513BEC /* W04_TiffanyUITests */,
+			);
+			name = W04_TiffanyUITests;
+			packageProductDependencies = (
+			);
+			productName = W04_TiffanyUITests;
+			productReference = 3FDF471C2E8E3D6D00513BEC /* W04_TiffanyUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3FDF46FD2E8E3D6C00513BEC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					3FDF47042E8E3D6C00513BEC = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					3FDF47112E8E3D6D00513BEC = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 3FDF47042E8E3D6C00513BEC;
+					};
+					3FDF471B2E8E3D6D00513BEC = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 3FDF47042E8E3D6C00513BEC;
+					};
+				};
+			};
+			buildConfigurationList = 3FDF47002E8E3D6C00513BEC /* Build configuration list for PBXProject "W04_Tiffany" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3FDF46FC2E8E3D6C00513BEC;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3FDF47062E8E3D6C00513BEC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3FDF47042E8E3D6C00513BEC /* W04_Tiffany */,
+				3FDF47112E8E3D6D00513BEC /* W04_TiffanyTests */,
+				3FDF471B2E8E3D6D00513BEC /* W04_TiffanyUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3FDF47032E8E3D6C00513BEC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3FDF47102E8E3D6D00513BEC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3FDF471A2E8E3D6D00513BEC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3FDF47012E8E3D6C00513BEC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3FDF470E2E8E3D6D00513BEC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3FDF47182E8E3D6D00513BEC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3FDF47142E8E3D6D00513BEC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3FDF47042E8E3D6C00513BEC /* W04_Tiffany */;
+			targetProxy = 3FDF47132E8E3D6D00513BEC /* PBXContainerItemProxy */;
+		};
+		3FDF471E2E8E3D6D00513BEC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3FDF47042E8E3D6C00513BEC /* W04_Tiffany */;
+			targetProxy = 3FDF471D2E8E3D6D00513BEC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3FDF47242E8E3D6D00513BEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3FDF47252E8E3D6D00513BEC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3FDF47272E8E3D6D00513BEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "UC.W04-Tiffany";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3FDF47282E8E3D6D00513BEC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "UC.W04-Tiffany";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3FDF472A2E8E3D6D00513BEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "UC.W04-TiffanyTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/W04_Tiffany.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/W04_Tiffany";
+			};
+			name = Debug;
+		};
+		3FDF472B2E8E3D6D00513BEC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "UC.W04-TiffanyTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/W04_Tiffany.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/W04_Tiffany";
+			};
+			name = Release;
+		};
+		3FDF472D2E8E3D6D00513BEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "UC.W04-TiffanyUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = W04_Tiffany;
+			};
+			name = Debug;
+		};
+		3FDF472E2E8E3D6D00513BEC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "UC.W04-TiffanyUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = W04_Tiffany;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3FDF47002E8E3D6C00513BEC /* Build configuration list for PBXProject "W04_Tiffany" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3FDF47242E8E3D6D00513BEC /* Debug */,
+				3FDF47252E8E3D6D00513BEC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3FDF47262E8E3D6D00513BEC /* Build configuration list for PBXNativeTarget "W04_Tiffany" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3FDF47272E8E3D6D00513BEC /* Debug */,
+				3FDF47282E8E3D6D00513BEC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3FDF47292E8E3D6D00513BEC /* Build configuration list for PBXNativeTarget "W04_TiffanyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3FDF472A2E8E3D6D00513BEC /* Debug */,
+				3FDF472B2E8E3D6D00513BEC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3FDF472C2E8E3D6D00513BEC /* Build configuration list for PBXNativeTarget "W04_TiffanyUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3FDF472D2E8E3D6D00513BEC /* Debug */,
+				3FDF472E2E8E3D6D00513BEC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3FDF46FD2E8E3D6C00513BEC /* Project object */;
+}
